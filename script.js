@@ -74,12 +74,20 @@ if (contactForm) {
         e.preventDefault();
 
         let name = document.querySelector("#contact-name").value.trim();
+        let email = document.querySelector("#contact-mail").value.trim();
 
-        if (name === "") {
-            sendMessage.textContent = "Please enter your name.";
+        if (name === "" && email=="" ) {
+            sendMessage.textContent = "Please enter your name and email address.";
             return;
         }
-
+        else if (name === "") {
+            sendMessage.textContent = "Please enter your name .";
+            return;
+        }
+        else if (email=="" ) {
+            sendMessage.textContent = "Please enter your email address.";
+            return;
+        }
         sendMessage.textContent = "Thank you, " + name + "! Your message has been sent successfully. We will contact you soon.";
     });
 }
