@@ -5,12 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Life Hub - Events</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header class="topbar">
             <a class="logo" href="index.html"><img src="images/logo.png" width="120" height="120" alt="Student Life Hub"></a>
             <div class="icon_menu">
-                <button ><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></button>
+                <button onclick="showSidebar()"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></button>
                 <nav class="menu" aria-label="Main">
                     <a href="index.html">Home</a>
                     <a href="courses.html">Courses</a>
@@ -63,7 +64,7 @@
         </section>
         <section class="event-registration">
             <h2>Register for an Event</h2>
-            <form class="event-form" action="#" method="get">
+            <form class="event-form"  method="get">
                 <p>
                     <label for="event-name">Name</label>
                     <input id="event-name" name="name" type="text" placeholder="Your name" required>
@@ -80,8 +81,8 @@
                         <option value="Sports Day">Sports Day</option>
                     </select>
                 </p>
-                <button type="submit">Register</button>
-                <p class="form-note">Demo form only. Registration details are not saved.</p>
+                <button id="register-button" type="submit">Register</button>
+                <p id="register-message"></p>
             </form>
         </section>
     </main>

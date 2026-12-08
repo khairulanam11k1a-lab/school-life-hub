@@ -5,12 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Student Life Hub - Clubs</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
     <header class="topbar">
             <a class="logo" href="index.html"><img src="images/logo.png" width="120" height="120" alt="Student Life Hub"></a>
             <div class="icon_menu">
-                <button ><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></button>
+                <button onclick="showSidebar()"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></button>
                 <nav class="menu" aria-label="Main">
                     <a href="index.html">Home</a>
                     <a href="courses.html">Courses</a>
@@ -21,7 +22,7 @@
             </div>
     </header>
     <main class="cv">
-      <div>
+      <section>
         <h1>Student Clubs and Campus Life</h1>
         <p>Make friends and try something new.</p>
         <ul class="skills">
@@ -30,32 +31,46 @@
           <li>Art</li>
           <li>Tech</li>
         </ul>
-      </div>
-      <div class="details">
-        <section class="panel">
-          <img src="images/football.jpg" width="800" height="400" alt="Football club">
-          <h2>Football Club</h2>
-          <p>Tue and Thu, 18:00</p>
-        </section>
-        <section class="panel">
-          <img src="images/music.avif" width="800" height="400" alt="Band club">
-          <h2>Band Club</h2>
-          <p>Jam session every week.</p>
-        </section>
-        <section class="panel">
-          <img src="images/coading.avif" width="800" height="400" alt="Coding club">
-          <h2>Coding Club</h2>
-          <p>Web and app projects.</p>
-        </section>
-      </div>
-      <div>
-        <h2>How to join</h2>
-        <ol>
-          <li>Visit the club fair.</li>
-          <li>Fill in the sign-up form.</li>
-          <li>Come to the first meeting.</li>
-        </ol>
-      </div>
+      </secttion>
+      <section class="details">
+          <div class="panel">
+              <img src="images/football.jpg" width="800" height="400" alt="Football club">
+              <h2>Football Club</h2>
+              <p>Tue and Thu, 18:00</p>
+          </div>
+          <div class="panel">
+              <img src="images/music.avif" width="800" height="400" alt="Band club">
+              <h2>Band Club</h2>
+              <p>Jam session every week.</p>
+          </div>
+          <div class="panel">
+              <img src="images/coading.avif" width="800" height="400" alt="Coding club">
+              <h2>Coding Club</h2>
+              <p>Web and app projects.</p>
+          </div>
+      </section>
+      <section class="section">
+          <div class="panel">
+              <p class="eyebrow">YOUR VOICE MATTERS</p>
+              <h2>Club Voting</h2>
+              <p>Which club is your favourite?</p>
+              <select id="club-vote">
+                  <option value="Football">Football Club</option>
+                  <option value="Band">Band Club</option>
+                  <option value="Coding">Coding Club</option>
+              </select>
+              <button id="vote-button" type="button">Submit Vote</button>
+              <p id="vote-result"></p>
+            </div>
+      </section>
+      <section>
+          <h2>How to join</h2>
+          <ol>
+            <li>Visit the club fair.</li>
+            <li>Fill in the sign-up form.</li>
+            <li>Come to the first meeting.</li>
+          </ol>
+      </section>
     </main>
     <footer>
         <p>© 2026 Student Life Hub · A student website project</p>

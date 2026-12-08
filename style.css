@@ -150,7 +150,7 @@ a { color: #123b66; }
 }
 
 /* home page cards */
-.section-heading {
+.FAQsection-heading {
   text-align: center;
   margin-bottom: 24px;
 }
@@ -240,6 +240,11 @@ event-form {
   border-radius: 8px;
   cursor: pointer;
 }
+#register-message {
+    color: #16a34a;
+    font-weight: bold;
+    margin-top: 12px;
+}
 /* contact form */
 .card {
   width: 100%;
@@ -270,6 +275,12 @@ button {
   cursor: pointer;
 }
 button:hover { background-color: #0b2947; }
+
+#send-message {
+    color: green;
+    font-weight: bold;
+    margin-top: 10px;
+}
 
 /* centred page (contact) */
 .center { 
@@ -369,12 +380,12 @@ footer p { margin: 0; }
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
         z-index: 100;
     }
-
-    .icon_menu:hover .menu,
+/*
+.icon_menu:hover .menu,
     .icon_menu:focus-within .menu{
-        display: flex;              /* hover korle dekhabe */
-    }
-
+        display: flex;              
+      }
+*/
     .menu a{
         display: block;
         padding: 8px 12px;
@@ -398,4 +409,48 @@ footer p { margin: 0; }
     th, td { padding: 6px; }
     .event-registration { padding: 16px; margin: 20px 0; }
     .card { padding: 16px; }
+  }
+
+/* FAQ and simple feature controls */
+details {
+  padding: 12px 0;
+  border-bottom: 1px solid #cbd5e1;
 }
+details:last-child { border-bottom: 0; }
+summary {
+  color: #123b66;
+  font-weight: bold;
+  cursor: pointer;
+}
+details p { margin: 8px 0 0; }
+select {
+  font: inherit;
+  padding: 8px 10px;
+  margin: 8px 8px 8px 0;
+  border: 1px solid #bac0c8;
+  background: #fff;
+  color: #1f2937;
+  max-width: 100%;
+}
+#recommend-result, #vote-result { margin-top: 12px; }
+
+/* contact info cards (one row on desktop) */
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.contact-card {
+  height: 100%;
+  background: #7cb4f0;
+  border: 1px solid #9cc7f5;
+  border-radius: 16px;
+  padding: 24px 12px;
+  text-align: center;
+}
+.contact-icon { font-size: 36px; line-height: 1; color: #0b1b4d; margin-bottom: 12px; }
+.contact-card h2 { font-size: 1rem; color: #1f2937; margin: 0 0 8px; letter-spacing: .3px; }
+.contact-card p { margin: 0; font-size: 1rem; overflow-wrap: anywhere; }
+@media (max-width: 768px) { .contact-cards { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 576px) { .contact-cards { grid-template-columns: 1fr; } }
