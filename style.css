@@ -189,10 +189,10 @@ section.notice p { margin: 0; font-size: 16px; }
 
 /* notice */
 .notice {
-  color: #7c2d12;
+  color: #fa0606af;
   background-color: #fff3e6;
   padding: 12px;
-  border-left: 4px solid #f28c28;
+  border-left: 10px solid #0cdf4b;
 }
 
 /* table */
@@ -216,7 +216,7 @@ th {
     border: 1px solid #cbd5e1;
     border-radius: 12px;
 }
-event-form {
+.event-form {
   width: 100%;
   max-width: none;
   margin: 0;
@@ -246,14 +246,6 @@ event-form {
     margin-top: 12px;
 }
 /* contact form */
-.card {
-  width: 100%;
-  max-width: 32rem;
-  margin: 0 auto 24px;
-  padding: 24px;
-  border: 2px solid #123b66;
-  background-color: white;
-}
 label {
   display: block;
   font-weight: bold;
@@ -300,6 +292,43 @@ button:hover { background-color: #0b2947; }
 .center ul { 
   list-style: none; padding: 0; 
 }
+
+/* FAQ and simple feature controls */
+details {
+  padding: 12px 0;
+  border-bottom: 1px solid #cbd5e1;
+}
+details:last-child { border-bottom: 0; }
+summary {
+  color: #123b66;
+  font-weight: bold;
+  cursor: pointer;
+}
+details p { margin: 8px 0 0; }
+select {
+  font: inherit;
+  padding: 8px 10px;
+  margin: 8px 8px 8px 0;
+  border: 1px solid #bac0c8;
+  background: #fff;
+  color: #1f2937;
+  max-width: 100%;
+}
+#recommend-result, #vote-result { margin-top: 12px; }
+
+/* contact info cards (one row on desktop) */
+.contact-cards { margin-bottom: 24px; }
+.contact-card {
+  height: 100%;
+  background: #4cc4f3ec;
+  border: 1px solid #9cc7f5;
+  border-radius: 16px;
+  padding: 24px 12px;
+  text-align: center;
+}
+.contact-icon { font-size: 36px; line-height: 1; color: #041c63e8; margin-bottom: 12px; }
+.contact-card h2 { font-size: 1rem; color: #1f2937; margin: 0 0 8px; letter-spacing: .3px; }
+.contact-card p { margin: 0; font-size: 1rem; overflow-wrap: anywhere; }
 
 /* footer */
 footer {
@@ -386,7 +415,7 @@ footer p { margin: 0; }
         display: flex;              
       }
 */
-    .menu a{
+  .menu a{
         display: block;
         padding: 8px 12px;
     }
@@ -408,49 +437,4 @@ footer p { margin: 0; }
     table { font-size: 14px; }
     th, td { padding: 6px; }
     .event-registration { padding: 16px; margin: 20px 0; }
-    .card { padding: 16px; }
-  }
-
-/* FAQ and simple feature controls */
-details {
-  padding: 12px 0;
-  border-bottom: 1px solid #cbd5e1;
 }
-details:last-child { border-bottom: 0; }
-summary {
-  color: #123b66;
-  font-weight: bold;
-  cursor: pointer;
-}
-details p { margin: 8px 0 0; }
-select {
-  font: inherit;
-  padding: 8px 10px;
-  margin: 8px 8px 8px 0;
-  border: 1px solid #bac0c8;
-  background: #fff;
-  color: #1f2937;
-  max-width: 100%;
-}
-#recommend-result, #vote-result { margin-top: 12px; }
-
-/* contact info cards (one row on desktop) */
-.contact-cards {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-  margin-bottom: 24px;
-}
-.contact-card {
-  height: 100%;
-  background: #7cb4f0;
-  border: 1px solid #9cc7f5;
-  border-radius: 16px;
-  padding: 24px 12px;
-  text-align: center;
-}
-.contact-icon { font-size: 36px; line-height: 1; color: #0b1b4d; margin-bottom: 12px; }
-.contact-card h2 { font-size: 1rem; color: #1f2937; margin: 0 0 8px; letter-spacing: .3px; }
-.contact-card p { margin: 0; font-size: 1rem; overflow-wrap: anywhere; }
-@media (max-width: 768px) { .contact-cards { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 576px) { .contact-cards { grid-template-columns: 1fr; } }
