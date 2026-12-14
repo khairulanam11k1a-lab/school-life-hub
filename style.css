@@ -150,10 +150,33 @@ a { color: #123b66; }
 }
 
 /* home page cards */
+
+/* FAQ  */
 .FAQsection-heading {
   text-align: center;
   margin-bottom: 24px;
 }
+details {
+  padding: 12px 0;
+  border-bottom: 1px solid #cbd5e1;
+}
+details:last-child { border-bottom: 0; }
+summary {
+  color: #123b66;
+  font-weight: bold;
+  cursor: pointer;
+}
+details p { margin: 8px 0 0; }
+select {
+  font: inherit;
+  padding: 8px 10px;
+  margin: 8px 8px 8px 0;
+  border: 1px solid #bac0c8;
+  background: #fff;
+  color: #1f2937;
+  max-width: 100%;
+}
+
 .eyebrow {
   color: #c2623a;
   font-size: 14px;
@@ -187,13 +210,6 @@ section.notice {
 section.notice h2 { color: white; }
 section.notice p { margin: 0; font-size: 16px; }
 
-/* notice */
-.notice {
-  color: #fa0606af;
-  background-color: #fff3e6;
-  padding: 12px;
-  border-left: 10px solid #0cdf4b;
-}
 
 /* table */
 table {
@@ -268,11 +284,26 @@ button {
 }
 button:hover { background-color: #0b2947; }
 
-#send-message {
-    color: green;
-    font-weight: bold;
-    margin-top: 10px;
+
+
+.center .details { 
+  justify-content: center; 
 }
+
+.center ul { 
+  list-style: none; padding: 0; 
+}
+#recommend-result, #vote-result { margin-top: 12px; }
+
+/* footer */
+footer {
+  margin-top: 24px;
+  padding-top: 12px;
+  border-top: 1px solid #cbd5e1;
+  text-align: center;
+  font-size: 16px;
+}
+footer p { margin: 0; }
 
 /* centred page (contact) */
 .center { 
@@ -285,60 +316,67 @@ button:hover { background-color: #0b2947; }
 .center .bio { 
   flex: 0 0 auto; }
 
-.center .details { 
-  justify-content: center; 
+  /* contact_card */
+
+.contact-cards {
+    margin-bottom: 34px;
 }
 
-.center ul { 
-  list-style: none; padding: 0; 
-}
-
-/* FAQ and simple feature controls */
-details {
-  padding: 12px 0;
-  border-bottom: 1px solid #cbd5e1;
-}
-details:last-child { border-bottom: 0; }
-summary {
-  color: #123b66;
-  font-weight: bold;
-  cursor: pointer;
-}
-details p { margin: 8px 0 0; }
-select {
-  font: inherit;
-  padding: 8px 10px;
-  margin: 8px 8px 8px 0;
-  border: 1px solid #bac0c8;
-  background: #fff;
-  color: #1f2937;
-  max-width: 100%;
-}
-#recommend-result, #vote-result { margin-top: 12px; }
-
-/* contact info cards (one row on desktop) */
-.contact-cards { margin-bottom: 24px; }
 .contact-card {
   height: 100%;
   background: #4cc4f3ec;
-  border: 1px solid #9cc7f5;
-  border-radius: 16px;
-  padding: 24px 12px;
-  text-align: center;
+  border: 1px solid #bfd6ee;
+  border-radius: 30px;
+  padding: 22px 12px;
+  text-align:center;
 }
-.contact-icon { font-size: 36px; line-height: 1; color: #041c63e8; margin-bottom: 12px; }
-.contact-card h2 { font-size: 1rem; color: #1f2937; margin: 0 0 8px; letter-spacing: .3px; }
-.contact-card p { margin: 0; font-size: 1rem; overflow-wrap: anywhere; }
+.contact-icon { 
+  font-size: 38px;
+   line-height:1; 
+   color: #041c63e8;
+    margin-bottom: 13px;
+   }
 
-/* footer */
-footer {
-  margin-top: 24px;
-  padding-top: 12px;
-  border-top: 1px solid #cbd5e1;
-  text-align: center;
-  font-size: 16px;
+.contact-card h2 {
+   font-size: 1rem; 
+   font-weight: bold;
+   color: #010a16; 
+   margin: 0 0 9px; 
+   letter-spacing: .4px; 
+  }
+
+.contact-card p {
+   margin: 0; 
+   font-size: 1rem; 
+   overflow-wrap: anywhere; 
+  }
+/* contactform */
+  .card {
+  width: 100%;
+  max-width: 38rem;
+  margin: 0 auto 24px;
+  padding: 24px;
+  border: 2px solid #123b66;
+  background-color: rgb(253, 246, 246);
+
 }
-footer p { margin: 0; }
+
+/* notice */
+.notice {
+  color: #fa0606af;
+  background-color: #fff3e6;
+  padding: 12px;
+  border-left: 10px solid #0cdf4b;
+}
+
+
+#send-message {
+  color: rgb(22, 241, 223);
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* ===== END CONTACT PAGE CSS ===== */
 
 @media (max-width: 768px) {
     body {
@@ -415,7 +453,7 @@ footer p { margin: 0; }
         display: flex;              
       }
 */
-  .menu a{
+    .menu a{
         display: block;
         padding: 8px 12px;
     }
@@ -437,4 +475,5 @@ footer p { margin: 0; }
     table { font-size: 14px; }
     th, td { padding: 6px; }
     .event-registration { padding: 16px; margin: 20px 0; }
-}
+    .card { padding: 16px; }
+  }
